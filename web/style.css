@@ -1,0 +1,25 @@
+:root{font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172d32;background:#f5f7f7;--green:#086556;--line:#dde6e4}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}body{padding-bottom:36px}.wrap{width:min(1150px,93%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}.bar,.brand,.intro,.filters,.actions,footer,.tabs,.row,.heading{display:flex;align-items:center;gap:12px}
+header .bar{min-height:78px}.brand{font-weight:720;font-size:19px;letter-spacing:-.6px}.logo{background:#086556;color:white;display:grid;place-items:center;width:32px;height:32px;border-radius:10px}
+#mode,.pill{font-size:12px;font-weight:600;color:var(--green);background:#e2f4ec;padding:4px 9px;border-radius:20px}
+.zone{margin-left:auto;margin-right:8px;font-size:13px;color:#53666a}
+button,input,select{border:1px solid #cbd8d7;background:white;color:#203a3c;font:inherit;font-size:14px;border-radius:9px;padding:10px 14px;min-height:42px;max-width:100%}
+button,select{cursor:pointer}button{font-weight:600}button:hover{background:#ecf6f3}.primary{background:var(--green);color:white;border-color:transparent}.primary:hover{background:#094d44}
+button:disabled{opacity:.48;cursor:default}.intro,footer,.heading,aside .bar{justify-content:space-between}.intro{padding:40px 0 26px}.eyebrow{color:var(--green);font-weight:700;letter-spacing:1.5px;font-size:11px}
+h1{font-size:clamp(30px,4vw,43px);letter-spacing:-1.65px;line-height:1.22;margin:6px 0 8px}p,footer{color:#54686b;font-size:14px}
+.filters{padding:15px;background:#e7eeed;border-radius:14px;flex-wrap:wrap}#query{flex:2;min-width:220px}.filters select{flex:1;min-width:150px}#clear,.tabs button{background:transparent;border:none;color:#486063}
+.grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(290px,1fr);gap:28px;margin:26px 0}
+.tabs{border-bottom:1px solid #d4e1de;margin-bottom:18px}.tabs button{border-radius:0;padding:8px 4px;margin-right:12px;border-bottom:3px solid transparent}.tabs [aria-pressed=true]{border-color:var(--green);color:var(--green)}
+section,aside{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 3px 8px #132f3304;overflow:hidden}
+section{margin-bottom:14px}.heading{padding:15px 20px;background:#fbfcfc}.heading span,small{color:#50686c;font-size:13px}h2{font-size:17px;letter-spacing:-.4px}
+.row{padding:17px 20px;border-top:1px solid var(--line);gap:17px;overflow-wrap:anywhere}.row:first-child{border-top:none}
+time{font-weight:650;color:#086556;font-variant-numeric:tabular-nums}.avatar{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#e6edfc;color:#36528c;font-size:13px;font-weight:600;flex:none}.tone1{background:#f9ebda;color:#89542a}.tone2{background:#f1e6fc;color:#775399}.row b,.row small{display:block}.row .pill{margin-left:auto}
+aside{padding:22px;align-self:start}aside p{margin:10px 0 20px;font-size:13px}
+pre{font-family:inherit;font-size:14px;line-height:1.58;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 0;padding:16px;background:#e2f4ec;border-radius:3px 15px 15px 15px;color:#123d34;font-variant-numeric:tabular-nums}
+pre::first-line{font-weight:700}.warn,#alert{color:#864a14;background:#fff0d8}#alert,.empty{padding:16px;border-radius:12px;margin-bottom:12px}
+footer{border-top:1px solid var(--line);padding-top:20px;font-size:13px;flex-wrap:wrap}footer select{margin-left:6px}.drop{outline:3px dashed #00856a;outline-offset:-6px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.intro,header .bar{flex-wrap:wrap}.zone{display:none}header .bar{padding:12px 0}.brand{margin-right:auto}#mode{margin-right:auto}.intro{padding-top:24px}.filters>*{min-width:100%!important}.row{gap:10px;padding:14px;flex-wrap:wrap}.avatar{display:none}.row div{max-width:75%}.actions{flex-wrap:wrap}}
+#scenario:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:18px;color:#385553;font-size:14px}
+#scenario select{margin-left:6px}#note{flex:1;min-width:230px}
+@media(max-width:500px){#scenario select{display:block;margin:6px 0 0;width:100%}#scenario label{width:100%}}

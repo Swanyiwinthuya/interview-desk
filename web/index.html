@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interview Desk • Schedule</title>
+<link rel="stylesheet" href="/style.css">
+<header><div class="wrap bar"><div class="brand"><span class="logo" aria-hidden="true">✓</span> Interview Desk</div>
+<span id="mode">Sample inbox</span><span class="zone">Bangkok · UTC+7</span>
+<button id="reset">Reload samples</button><button id="upload" class="primary">Import emails</button>
+<input type="file" accept=".eml" multiple id="files" hidden></div></header>
+<main class="wrap">
+<div class="intro"><div><p class="eyebrow" id="eyebrow">RECRUITING &nbsp; / &nbsp; SCHEDULE</p>
+<h1>Interview schedule</h1><p id="stats" aria-live="polite">Reading messages…</p></div>
+<div class="actions"><button id="csv">Export CSV</button><button id="ics">Add to calendar ↓</button></div></div>
+<div id="scenario" hidden><label>Demo inbox <select id="case">
+<option value="samples">All three emails</option>
+<option value="step1">1 · First engineering email</option>
+<option value="step2">2 · Sales arrives separately</option>
+<option value="step3">3 · Earlier engineering date arrives</option>
+<option value="examples">Thai dates and review cases</option>
+</select></label><span id="note"></span></div>
+<div id="alert" role="alert" hidden></div>
+<div class="filters">
+<input type="search" id="query" placeholder="Search candidates or roles" aria-label="Search candidates or roles">
+<select id="roles" aria-label="Position"><option>All positions</option></select>
+<select id="dates" aria-label="Interview date"><option>All dates</option></select>
+<button id="clear">Clear filters</button></div>
+<div class="grid">
+<div>
+<div class="tabs"><button id="agenda" aria-pressed="true">Schedule</button><button id="inbox" aria-pressed="false">Source emails</button></div>
+<div id="list"></div>
+</div>
+<aside><div class="bar"><h2>LINE preview</h2><span class="pill">Preview only</span></div>
+<p>One summary per position. Filters only affect this preview and exports.</p>
+<div id="messages"></div>
+</aside>
+</div>
+<footer><span id="hint">Drop .eml files here to replace the samples. No messages are sent.</span>
+<label id="engineLabel">Subject matching <select id="engine"><option value="offline">Offline</option><option value="semantic">Ollama · all-minilm</option></select></label></footer>
+</main>
+<script src="/app.js"></script></html>

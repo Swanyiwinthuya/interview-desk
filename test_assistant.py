@@ -13,7 +13,7 @@ def email(body, subject="Interview Appointment for AI Engineer on 30th Jul, 2026
     mail = EmailMessage()
     mail["Subject"] = subject
     mail.set_content(body)
-    return mail.as_bytes()
+    return mail.as_bytes(policy=mail.policy.clone(max_line_length=998))
 
 
 class AssistantTest(unittest.TestCase):

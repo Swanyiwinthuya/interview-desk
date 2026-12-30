@@ -77,6 +77,13 @@ class DashboardTests(TestCase):
         )
         self.assertEqual(rows[0][0].isoformat(), "2027-01-20T14:30:00")
 
+    def test_compact_thai_date(self):
+        rows = extract(email(
+            "ชื่อผู้สมัคร: สมหญิง\nตำแหน่ง: นักพัฒนา\nเวลา: 14.30 น.",
+            "นัดสัมภาษณ์งาน ตำแหน่ง นักพัฒนาวันที่20 มกราคม 2570",
+        ))
+        self.assertEqual(rows[0][0].isoformat(), "2027-01-20T14:30:00")
+
     def test_labeled_records(self):
         rows = extract(email("Name: Jane\nTime: 11:00\nName: Bob\nTime: 12:30 PM"))
         self.assertEqual(len(rows), 2)

@@ -80,7 +80,7 @@ def subject_role(subject, semantic=None):
     ):
         raise ValueError("Check cancellation or change manually")
     match = re.fullmatch(
-        r"(.+?)(?:\s+for\s+|\s*[:–-]\s*|\s*ตำแหน่ง\s*)(.+?)(?:\s+(?:on|วันที่)\s+(.+))?",
+        r"(.+?)(?:\s+for\s+|\s*[:–-]\s*|\s*ตำแหน่ง\s*)(.+?)(?:(?:\s+on\s+|\s*วันที่\s*)(.+))?",
         s,
         re.I,
     )
